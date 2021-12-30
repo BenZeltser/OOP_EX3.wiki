@@ -1,10 +1,4 @@
 
-# Introduction 🧮 
-
- on this project we will write a Python program that will focus on Graph theory  
- by implementing the ideas the principles that we learn in the Object oriented programming course.  
- The program will present a Directed weighted graph using a Json file that speficies it's nodes and edges and it's Geographical coordinates.  
-
 # Features
 
 #### The Program is cosistent of the following features:
