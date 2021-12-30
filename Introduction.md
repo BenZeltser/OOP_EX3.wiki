@@ -8,6 +8,45 @@
 
 # features
 
+# Features
+
+#### The Program is cosistent of the following features:
+
+### -Graph Plot 
+Display the Graph with a scaled coordinate 2D [plane](https://en.wikipedia.org/wiki/Plane_(geometry)) that presents the graph's nodes and edges according to it's coordinate data 
+
+### -Save Graph
+You may modify/Create a new graph and save the changes made in a new Json file.
+
+### -Load Graph 
+You may load a Json file the presents the Graph into the Program.
+
+### - [Shortest Path](https://en.wikipedia.org/wiki/Shortest_path_problem)
+This feature allows the user to find the shortest path in a graph by using [Dijkstra's Shortest Path algorithm](https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm).    
+the prompoted value to the user will be the shortest path between two given nodes within the graph.  
+
+_Example: 2->3->4->8->9 is the shortest path between Node 2 and Node 9_
+
+### - [Travelling salesman problem (TSP)](https://en.wikipedia.org/wiki/Travelling_salesman_problem)
+
+ brief explaination by wikipedia: 
+
+
+" _The travelling salesman problem (also called the travelling salesperson problem or TSP) asks the following question: "Given a list of cities and the distances between each pair of cities, what is the shortest possible route that visits each city exactly once and returns to the origin city?" It is an NP-hard problem in combinatorial optimization, important in theoretical computer science and operations research._"
+
+### - [Graph center](https://en.wikipedia.org/wiki/Graph_center) 
+
+_Courtesy of [wolfram](https://mathworld.wolfram.com/GraphCenter.html)_ 
+
+
+" The center of a graph G is the set of vertices of graph eccentricity equal to the graph radius (i.e., the set of central points). In the above illustration, center nodes are shown in red."
+
+
+
+
+![Center](https://mathworld.wolfram.com/images/eps-gif/GraphCenters_700.gif)
+
+
 # Project participants
 
 # Sources
