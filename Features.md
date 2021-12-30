@@ -3,6 +3,9 @@ The Program is cosistent of the following features:
 
 ### -Graph Plot 📈 
 Display the Graph with a scaled coordinate 2D [plane](https://en.wikipedia.org/wiki/Plane_(geometry)) that presents the graph's nodes and edges according to it's coordinate data 
+
+![graphPlot](https://seaborn.pydata.org/_images/relational_6_0.png)
+
 ***
 
 
