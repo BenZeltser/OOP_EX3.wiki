@@ -1,9 +1,4 @@
 
-# Home 🏡 
-### welcome to the home page!  
-#### here we will over-view the project and its basic utilities and its features
-![Graph](https://www.real-statistics.com/wp-content/uploads/2021/01/network-diagram-nodes-edges.png)
-
 
 # Introduction 🧮 
 
