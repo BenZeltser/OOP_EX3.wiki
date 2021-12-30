@@ -1,5 +1,5 @@
 # Home 🏡   
-#### Welcome to the Project wiki! 👋 
+#### Welcome 👋 
 ![Graph](https://www.real-statistics.com/wp-content/uploads/2021/01/network-diagram-nodes-edges.png)
 
 #### Introduction 🧮 
