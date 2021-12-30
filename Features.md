@@ -54,7 +54,3 @@ _Courtesy of [wolfram](https://mathworld.wolfram.com/GraphCenter.html)_
 
 ![Center](https://mathworld.wolfram.com/images/eps-gif/GraphCenters_700.gif)
 
-
-# Project participants
-
-# Sources
