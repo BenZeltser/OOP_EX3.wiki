@@ -42,7 +42,7 @@ brief explaination by wikipedia:
 ***
 
 
-### - [Graph center](https://en.wikipedia.org/wiki/Graph_center) 🔽 
+### - [Graph center](https://en.wikipedia.org/wiki/Graph_center) 🔴 
 
 _Courtesy of [wolfram](https://mathworld.wolfram.com/GraphCenter.html)_ 
 
