@@ -25,7 +25,7 @@ You may load a Json file the presents the Graph into the Program.
 ***
 
 
-### - [Shortest Path](https://en.wikipedia.org/wiki/Shortest_path_problem) 
+### - [Shortest Path](https://en.wikipedia.org/wiki/Shortest_path_problem) 🚶 
 
 
 
@@ -36,7 +36,7 @@ _Example: 2->3->4->8->9 is the shortest path between Node 2 and Node 9_
 ***
 
 
-### - [Travelling salesman problem (TSP)](https://en.wikipedia.org/wiki/Travelling_salesman_problem)
+### - [Travelling salesman problem (TSP)](https://en.wikipedia.org/wiki/Travelling_salesman_problem) 🕴️ 
 
 ![tsp](http://www.opl.ufc.br/post/tsp/featured.png)
 
@@ -50,7 +50,7 @@ brief explaination by wikipedia:
 ***
 
 
-### - [Graph center](https://en.wikipedia.org/wiki/Graph_center) 
+### - [Graph center](https://en.wikipedia.org/wiki/Graph_center) 🔽 
 
 _Courtesy of [wolfram](https://mathworld.wolfram.com/GraphCenter.html)_ 
 
